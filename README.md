@@ -1,4 +1,11 @@
 # Fab Start 04 · From Structure to Signal
+
+![Original conceptual project cover](docs/media/project-poster.svg)
+
+*Original conceptual cover; actual application screenshots appear below.*
+
+[![Scientific checks](https://github.com/Hosseinkarbalaei/fab-04-device-fabrication/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Hosseinkarbalaei/fab-04-device-fabrication/actions/workflows/ci.yml)
+
 [فارسی](README.fa.md) · Independent educational project by **Hosseinkarbalaei**.
 
 [**Download the complete offline presentation**](https://github.com/Hosseinkarbalaei/fab-04-device-fabrication/releases/download/v0.1.0/Fab-Start-04-Public-Offline.zip) · [Editable full source ZIP](https://github.com/Hosseinkarbalaei/fab-04-device-fabrication/releases/download/v0.1.0/Fab-Start-04-Public-Source.zip)

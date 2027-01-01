@@ -1,4 +1,11 @@
 # فب استارت ۰۴ | از سازه تا سیگنال
+
+![پوستر مفهومی اختصاصی پروژه](docs/media/project-poster.svg)
+
+*پوستر مفهومی اصیل؛ تصویر واقعی شبیه‌سازی در بخش پیش‌نمایش‌هاست.*
+
+[![Scientific checks](https://github.com/Hosseinkarbalaei/fab-04-device-fabrication/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Hosseinkarbalaei/fab-04-device-fabrication/actions/workflows/ci.yml)
+
 [English](README.md) · پروژهٔ آموزشی مستقل Hosseinkarbalaei
 
 [**دانلود ارائهٔ آفلاین کامل**](https://github.com/Hosseinkarbalaei/fab-04-device-fabrication/releases/download/v0.1.0/Fab-Start-04-Public-Offline.zip) · [دانلود سورس کامل قابل ویرایش](https://github.com/Hosseinkarbalaei/fab-04-device-fabrication/releases/download/v0.1.0/Fab-Start-04-Public-Source.zip)
