@@ -1,0 +1,17 @@
+{
+  "tag": "v0.1.0",
+  "edition": "public",
+  "archives": {
+    "Fab-Start-04-Public-Offline.zip": {
+      "bytes": 19148453,
+      "sha256": "9b1e7f88241ce7c25b5c872a7bc93a9baaf206709cbaf4d1c00e168a7deee449",
+      "url": "https://github.com/Hosseinkarbalaei/fab-04-device-fabrication/releases/download/v0.1.0/Fab-Start-04-Public-Offline.zip"
+    },
+    "Fab-Start-04-Public-Source.zip": {
+      "bytes": 38048916,
+      "sha256": "0db0319f7c257aca4c8b8c79b59fda1c870dc578b5cd3a8b2d229c550242c449",
+      "url": "https://github.com/Hosseinkarbalaei/fab-04-device-fabrication/releases/download/v0.1.0/Fab-Start-04-Public-Source.zip"
+    }
+  },
+  "offline_html_sha256": "22d733987a4bf11bccfec57f410fd066c5d626896a3d9e5f2673e5b9586df557"
+}

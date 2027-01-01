@@ -1,0 +1,51 @@
+{
+  "assumed": {
+    "f0_Hz": 1000.0,
+    "a_m_s2": 9.80665,
+    "A_um2": 2000,
+    "gap_um": 2,
+    "x_steady_um": -0.24840534639153292
+  },
+  "checks": [
+    {
+      "quantity": "response",
+      "zeta": 0.2,
+      "samples": 50001,
+      "max_abs_m": 1.6940658945086007e-21
+    },
+    {
+      "quantity": "response",
+      "zeta": 0.35,
+      "samples": 50001,
+      "max_abs_m": 1.6940658945086007e-21
+    },
+    {
+      "quantity": "response",
+      "zeta": 0.7,
+      "samples": 50001,
+      "max_abs_m": 1.641126335305207e-21
+    },
+    {
+      "quantity": "frequency",
+      "zeta": 0.2,
+      "samples": 30001,
+      "max_abs": 1.3322676295501878e-15
+    },
+    {
+      "quantity": "frequency",
+      "zeta": 0.7,
+      "samples": 30001,
+      "max_abs": 5.551115123125783e-16
+    },
+    {
+      "quantity": "gap capacitance ratio",
+      "samples": 20001,
+      "max_abs": 1.942890293094024e-16,
+      "C0_fF": 8.854187812800001,
+      "Cplus_at_0.6um_fF": 12.648839732571432,
+      "Cminus_at_0.6um_fF": 6.810913702153848
+    }
+  ],
+  "total_samples": 230006,
+  "note": "Generic educational small-signal ideal geometry. Motion geometry and timeline exaggerated. No measured data or industrial recipe."
+}
