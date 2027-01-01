@@ -1,0 +1,170 @@
+{
+  "edition": "public",
+  "assets": [
+    {
+      "filename": "opt2026-fig7.jpg",
+      "source": "https://doi.org/10.3390/mi17010129",
+      "credit": "Dongda Yang et al., Micromachines 17(1),129 (2026), Fig.7",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "context": "Optical/SEM fabricated MEMS",
+      "modifications": "JPEG re-encoding/resizing",
+      "bytes": 839821,
+      "sha256": "7a19871ae267458b0b3ec530704f014b95e017422fdf72d5c8f8d31fab2a5fd6"
+    },
+    {
+      "filename": "opt2026-fig7-initial-detail.jpg",
+      "source": "https://doi.org/10.3390/mi17010129",
+      "credit": "Dongda Yang et al., Micromachines 17(1),129 (2026), Fig.7",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "context": "Initial device",
+      "modifications": "Clearly identified detail crop",
+      "bytes": 373454,
+      "sha256": "ec1e0b8328b43784fe8dbd517cd852f86b1023b33780ae65268311864cfac3cc"
+    },
+    {
+      "filename": "opt2026-fig7-optimized-detail.jpg",
+      "source": "https://doi.org/10.3390/mi17010129",
+      "credit": "Dongda Yang et al., Micromachines 17(1),129 (2026), Fig.7",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "context": "Sensitivity-oriented device",
+      "modifications": "Clearly identified detail crop",
+      "bytes": 411725,
+      "sha256": "78153739300f3df671f56e84e5dafa428cf79f3ea1cc6034f1975eb705b9e0fe"
+    },
+    {
+      "filename": "opt2026-fig8.jpg",
+      "source": "https://doi.org/10.3390/mi17010129",
+      "credit": "Dongda Yang et al., Micromachines 17(1),129 (2026), Fig.8",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "context": "Actual measurement setup and packaged PCB",
+      "modifications": "JPEG re-encoding/resizing",
+      "bytes": 720807,
+      "sha256": "916c044a4fc52b681808edb812f46aeda354459ed3852035cbf64a72c3cd7f65"
+    },
+    {
+      "filename": "islx-package.jpg",
+      "source": "https://doi.org/10.3390/mi14061188",
+      "credit": "Zayed Ahmed et al., Micromachines 14(6),1188 (2023), Fig.3 right",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "context": "Actual ISLX ceramic package beside Canadian 10-cent coin",
+      "modifications": "Explicit right-panel photo crop",
+      "bytes": 261829,
+      "sha256": "b53b4396096dcce807b2ab24483d720e6f1b2e177c2098cef3aa1d58f1b84e63"
+    },
+    {
+      "filename": "wu2026-fig2.png",
+      "source": "https://doi.org/10.1038/s41378-026-01460-5",
+      "credit": "Wu et al., Microsystems & Nanoengineering 12:334 (2026), Fig. 2",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "context": "Complete source figure",
+      "modifications": "Unmodified original",
+      "bytes": 1859016,
+      "sha256": "c2dea604e433c157b414505dc496f3e1ee485b35cf1efa88acc78117e0141004"
+    },
+    {
+      "filename": "wu2026-fig2-chip-detail.png",
+      "source": "https://doi.org/10.1038/s41378-026-01460-5",
+      "credit": "Wu et al., Microsystems & Nanoengineering 12:334 (2026), Fig. 2",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "context": "Fabricated chip/SEM panels d–f",
+      "modifications": "Explicit crop",
+      "bytes": 606084,
+      "sha256": "9f8287af5bb094d2dbb9cf83982c364b8217b78e505487b4a706e47f51c436c8"
+    },
+    {
+      "filename": "wu2026-fig2-measured-detail.png",
+      "source": "https://doi.org/10.1038/s41378-026-01460-5",
+      "credit": "Wu et al., Microsystems & Nanoengineering 12:334 (2026), Fig. 2",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "context": "Air impedance and water packaged response panels g–h",
+      "modifications": "Explicit crop",
+      "bytes": 230545,
+      "sha256": "c9a3d8fe48641330f85e69f7cf046aac8f5c33a07d7528cf54e95c5ec48b7261"
+    },
+    {
+      "filename": "wu2026-fig2-package-detail.png",
+      "source": "https://doi.org/10.1038/s41378-026-01460-5",
+      "credit": "Wu et al., Microsystems & Nanoengineering 12:334 (2026), Fig. 2",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "context": "Flexible device panel i",
+      "modifications": "Explicit crop",
+      "bytes": 880882,
+      "sha256": "ca3da16ddcc08101d83ac6770e4e1869dab4ca6ad5713d55675801b51872c10b"
+    },
+    {
+      "filename": "nist-bonder.jpg",
+      "source": "https://www.nist.gov/image/suss-microtec-sb6-gen-2-wafer-bonder",
+      "credit": "Source: NIST NanoFab / NIST",
+      "license": "NIST public information",
+      "license_url": "https://www.nist.gov/copyrights-disclaimers",
+      "context": "Suss SB6 Gen2 2024",
+      "modifications": "JPEG conversion/resizing only",
+      "bytes": 58568,
+      "sha256": "7d9d9aa7b29c14cbd60e49e5afb91ee12fc8ff62b847e6547589e30a7ad0b0df"
+    },
+    {
+      "filename": "nist-drie.jpg",
+      "source": "https://www.nist.gov/image/spts-omega-lpx-deep-silicon-etcher",
+      "credit": "Source: NIST NanoFab / NIST",
+      "license": "NIST public information",
+      "license_url": "https://www.nist.gov/copyrights-disclaimers",
+      "context": "SPTS Omega LPX 2025",
+      "modifications": "JPEG conversion/resizing only",
+      "bytes": 247929,
+      "sha256": "d6f5b45c3d41036dc6aa027663ace907b8265b3ecce2503750d204291bd77da6"
+    },
+    {
+      "filename": "nist-cmp.jpg",
+      "source": "https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-ipec-472-chemical-mechanical-polisher-cmp",
+      "credit": "Source: NIST NanoFab / NIST",
+      "license": "NIST public information",
+      "license_url": "https://www.nist.gov/copyrights-disclaimers",
+      "context": "IPEC472 CMP",
+      "modifications": "JPEG conversion/resizing only",
+      "bytes": 269389,
+      "sha256": "c00f6d613adca5756396b5643b2f426d20eed702810065080e2958ae5894517e"
+    },
+    {
+      "filename": "nist-dicing.jpg",
+      "source": "https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-disco-dad-341-dicing-saw",
+      "credit": "Source: NIST NanoFab / NIST",
+      "license": "NIST public information",
+      "license_url": "https://www.nist.gov/copyrights-disclaimers",
+      "context": "ADT7132 dicing saw",
+      "modifications": "JPEG conversion/resizing only",
+      "bytes": 38980,
+      "sha256": "e639fc88a4b0405e6860b122402003f31fd353495f25fcfc9b09f0bd8a9ed61a"
+    },
+    {
+      "filename": "nist-wirebond.jpg",
+      "source": "https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-kulicke-and-soffa-model-4526-wedge-wire-bonder",
+      "credit": "Source: NIST NanoFab / NIST",
+      "license": "NIST public information",
+      "license_url": "https://www.nist.gov/copyrights-disclaimers",
+      "context": "K&S wedge wire bonder",
+      "modifications": "JPEG conversion/resizing only",
+      "bytes": 28772,
+      "sha256": "74e47c6d4cf2c5e973067dcfa278fb8998e7dbf35ef646f2b435911244526439"
+    },
+    {
+      "filename": "nist-nanophotonic-motion.jpg",
+      "source": "https://www.nist.gov/news-events/news/2012/09/fast-and-sensitive-nanophotonic-motion-sensor-developed-silicon",
+      "credit": "Source: NIST NanoFab / NIST",
+      "license": "NIST public information",
+      "license_url": "https://www.nist.gov/copyrights-disclaimers",
+      "context": "False-color SEM of nanophotonic motion sensor (2012)",
+      "modifications": "JPEG conversion/resizing only",
+      "bytes": 56293,
+      "sha256": "e53dc1a7f8505737109d2f86b3403a9dbfcb44165df7651b588f40f155f33248"
+    }
+  ]
+}

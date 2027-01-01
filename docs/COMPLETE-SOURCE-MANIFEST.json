@@ -1,0 +1,390 @@
+{
+  "entrypoint": "index.html",
+  "edition": "public",
+  "files": {
+    "LICENSE-SCOPE.md": {
+      "sha256": "079e97c4c3efc3c7489f4a0566b0f924af017907fa9741ac64e6c2daa550fa8c",
+      "bytes": 630
+    },
+    "index.html": {
+      "sha256": "22d733987a4bf11bccfec57f410fd066c5d626896a3d9e5f2673e5b9586df557",
+      "bytes": 25313313
+    },
+    "build.py": {
+      "sha256": "fd3c43485e5f0aede9cdfef1eeeb430f24f9e260c7d108a1f1b4824a6d26b751",
+      "bytes": 1674
+    },
+    "README.md": {
+      "sha256": "7df1042516e3ea88fe4537b040ed1252ebc9e086b5310e13b6fa00df0b0aefbf",
+      "bytes": 2435
+    },
+    "package_public.py": {
+      "sha256": "b4833100df13794ca5093f48cbd7c169dda5a76ec75d72ae538ada588577ad21",
+      "bytes": 1685
+    },
+    "LICENSE": {
+      "sha256": "5278b11de84eb201c12120a4eaad8dcb6fb8f536c44bdba28e90215c07107d49",
+      "bytes": 1098
+    },
+    "CHANGELOG.md": {
+      "sha256": "dbb0c949e7c01fee794984cdece299ead9213babb5ac432f363925c54932db8d",
+      "bytes": 255
+    },
+    "package.json": {
+      "sha256": "1239d4d885dcad42201a27ed9324f8f0f760b78700d8db9ced39a511cffe7eae",
+      "bytes": 18
+    },
+    "SECURITY.md": {
+      "sha256": "9b452fe8df483159127dc92e27b2b6c5d91f4c2ca3f3828a9ab89527909b0eb4",
+      "bytes": 375
+    },
+    ".gitignore": {
+      "sha256": "cdd6fc4bc11582a3e7f4cdbbedfc1161ac37b685b2c59c48ad55b34166923726",
+      "bytes": 186
+    },
+    "AGENTS.md": {
+      "sha256": "527d1c9be069769eeb5d7ef3c9674bef0f2f9372ac6ff18eda404819da805e0e",
+      "bytes": 474
+    },
+    "CONTRIBUTING.md": {
+      "sha256": "dc169b77219e8c4ee1d51e68669f43576e8b1142ae0da2ed4479af1b7b30df94",
+      "bytes": 411
+    },
+    "README.fa.md": {
+      "sha256": "fded64c1cedf074667be902f1148764524aa85d8804c097d9a19555651a18a6a",
+      "bytes": 1956
+    },
+    "Fab-Start-04-Speaker-Script.pdf": {
+      "sha256": "a6b6a99f172b60b611984011e227ba6bb3d52d5d4dbff831e4682e94af75c830",
+      "bytes": 722947
+    },
+    "deps/stress-final.mjs": {
+      "sha256": "bf07387daffa565c63da00d9a3177d368c4a1157f1a2e7fe2621cf4a3902c194",
+      "bytes": 1803
+    },
+    "deps/qa.mjs": {
+      "sha256": "66272079fa7dae3543a62d367821d035f981b2303cb39271d27c85c55876de33",
+      "bytes": 3268
+    },
+    "deps/release-entry-qa.mjs": {
+      "sha256": "7fdbcf1f14b5f26ba92aabb2bf500d234a0f7481bd00a805665303debe2b4c8e",
+      "bytes": 3327
+    },
+    "deps/review-evidence.mjs": {
+      "sha256": "95b1062b9d23481037c83d4e2286fa80cd2cca55ea5f62b2e554c562e43b47f2",
+      "bytes": 4833
+    },
+    "deps/accessibility.mjs": {
+      "sha256": "4109164db7b06ca69a1b5a40137d1dad12b722955f7ff6b6ad9bd468c0dd1f3b",
+      "bytes": 5948
+    },
+    "deps/mission-final.mjs": {
+      "sha256": "28446b0ab8e52a92aed733ca7328d6d6d16a8629bd4ab8e990f616df7da85a58",
+      "bytes": 3911
+    },
+    "deps/package.json": {
+      "sha256": "2bd21668e535df77f8717aa8686c75be0e0e55b729485edd3842053660334ef8",
+      "bytes": 482
+    },
+    "deps/speaker-pdf.mjs": {
+      "sha256": "d9f07c24eefeb8de983fcc90a58d1d0d3958d7776de1893d259a90bede02dc50",
+      "bytes": 6784
+    },
+    "deps/package-lock.json": {
+      "sha256": "36a697e639ced8fa2ce0f5d37f41d59f0e9cfe4103464d6e755d6bfe556a8b78",
+      "bytes": 16491
+    },
+    "deps/interactions.mjs": {
+      "sha256": "4fd632e2e9720104a1179b0511cb02677f39963e269448cdbd50fe2c3ac59ec6",
+      "bytes": 7119
+    },
+    "deps/critical-audit.mjs": {
+      "sha256": "e02834c3a96deafb42baaffab18217f45674dbbd78787860d06959a59f328663",
+      "bytes": 4111
+    },
+    "docs/QA.md": {
+      "sha256": "9cc6b2545ddd111d6bde22e5f834ea8ac9c6c0cb58d7d43b56092b80177291df",
+      "bytes": 685
+    },
+    "docs/ARCHITECTURE.md": {
+      "sha256": "f406a9d97e7e9320104c4312da65a48c2f029d71d436ad7b88acded6e2e9eaf0",
+      "bytes": 676
+    },
+    "docs/ROADMAP.md": {
+      "sha256": "df6b28f97711b1bb404b20f83caadd390282a745f11f9575a5aa35f809d8e6dd",
+      "bytes": 285
+    },
+    "docs/RELEASE-NOTES.md": {
+      "sha256": "815d9c1760624afca79375ade3975b09bc37fbb5865f759f96e771f34b373038",
+      "bytes": 382
+    },
+    "docs/PROJECT_STATUS.md": {
+      "sha256": "65048eeaf429b531c63a5326b9468a509c1edc24a3bb127d03e817609431bb5d",
+      "bytes": 346
+    },
+    "docs/ASSET-LICENSES.md": {
+      "sha256": "0e32db8ffa5c86a3ef72e829a8a38ca87f6a1e33c166e4e295d849f0cb6d0ee1",
+      "bytes": 1711
+    },
+    "src/lesson.js": {
+      "sha256": "12ddf14225f1f9364706f01048fb2f2937768ac9927309ad8c825eaf99ac1a28",
+      "bytes": 58336
+    },
+    "src/models.mjs": {
+      "sha256": "81f41031db1f31bcf9c0ea359a9a29a017aa839898e5dd24d010fdcef0ffaeec",
+      "bytes": 6920
+    },
+    "src/sources.js": {
+      "sha256": "c565448e091e0d2f816477857bca7e8e4a854e374772c7e4e1ad8ceb21a2058a",
+      "bytes": 8138
+    },
+    "src/scenes.js": {
+      "sha256": "ff6399bf03b026cd1af336995fffcaf2f9e48c900507ea004c33f9242b1da125",
+      "bytes": 62758
+    },
+    "src/graphics.js": {
+      "sha256": "22ca307abb84b63922587764fb8738dc5a93863cb06d844b29491889f39f4ad3",
+      "bytes": 49789
+    },
+    "src/motion.js": {
+      "sha256": "d080e84e176f31e26cce45d4815bd192a28b6fa011773e89cc4b4b80f1015120",
+      "bytes": 5663
+    },
+    "src/app.js": {
+      "sha256": "7b92853a8468e97e6dbf537ad5e4ad12f062a5f05bd696927b2594ca952faef3",
+      "bytes": 19145
+    },
+    "src/style.css": {
+      "sha256": "9007a43cfe7229ab96d8ac5a016a5631ec18b161c2db83902003144013b743b8",
+      "bytes": 31822
+    },
+    "src/shell.html": {
+      "sha256": "400882971e089908479d6531d91f98d869632931287971a592e3957d30f73ec7",
+      "bytes": 754
+    },
+    "cpp-verify/mems_reference.cpp": {
+      "sha256": "e4afdbcf79171c54054414ff089a85e6d4db5153d28971579c274047a258b0c5",
+      "bytes": 1374
+    },
+    "python/reference-check.py": {
+      "sha256": "5b43b7866d992289eff53d9b3676c52ef4fef24769e9ecf9795d221219e59e86",
+      "bytes": 4865
+    },
+    "python/mems-process-motion.py": {
+      "sha256": "a19b64076bae92ab81d5a594529e61831620ac6be35bcd3b43e3b90b06791810",
+      "bytes": 16788
+    },
+    "tests/public-entry.json": {
+      "sha256": "323703cbb947f9644fd8f940e19ad895ab83669fff75cdb2f9a70bd3be97a7b2",
+      "bytes": 9543
+    },
+    "tests/models.mjs": {
+      "sha256": "16e46bdf82013600570980f54c2485f07144a67b3e7feb2f743808a9feb22213",
+      "bytes": 4636
+    },
+    "assets/mems-packaging.webm": {
+      "sha256": "ec7a5857a2975544129175ff1bafb6e758175902be28f1ea314d2d4426f782e1",
+      "bytes": 1250479
+    },
+    "assets/mems-capacitance-poster.jpg": {
+      "sha256": "ce2f82bf1b1880e35984c93562b81226303b8587ae12b9aaff06f47685edb7e4",
+      "bytes": 132927
+    },
+    "assets/nist-cmp.jpg": {
+      "sha256": "c00f6d613adca5756396b5643b2f426d20eed702810065080e2958ae5894517e",
+      "bytes": 269389
+    },
+    "assets/cover.jpg": {
+      "sha256": "f6f54cda982d278c948673c6fc4390b937963ec6a3ee23d8a06d58553690ec8b",
+      "bytes": 367049
+    },
+    "assets/opt2026-fig7.jpg": {
+      "sha256": "7a19871ae267458b0b3ec530704f014b95e017422fdf72d5c8f8d31fab2a5fd6",
+      "bytes": 839821
+    },
+    "assets/nist-drie.jpg": {
+      "sha256": "d6f5b45c3d41036dc6aa027663ace907b8265b3ecce2503750d204291bd77da6",
+      "bytes": 247929
+    },
+    "assets/opt2026-fig7-optimized-detail.jpg": {
+      "sha256": "78153739300f3df671f56e84e5dafa428cf79f3ea1cc6034f1975eb705b9e0fe",
+      "bytes": 411725
+    },
+    "assets/mems-dynamics-poster.jpg": {
+      "sha256": "f8f21ed060d485d6982a51042d4af71551311726a22cd2d0997286d218ee1c4e",
+      "bytes": 130416
+    },
+    "assets/nist-nanophotonic-motion.jpg": {
+      "sha256": "e53dc1a7f8505737109d2f86b3403a9dbfcb44165df7651b588f40f155f33248",
+      "bytes": 56293
+    },
+    "assets/wu2026-fig2-measured-detail.png": {
+      "sha256": "c9a3d8fe48641330f85e69f7cf046aac8f5c33a07d7528cf54e95c5ec48b7261",
+      "bytes": 230545
+    },
+    "assets/mems-capacitance.webm": {
+      "sha256": "c91b7813083d027fd3050926112d2f9c918281ddd4f454b4479bdd59374b9a2f",
+      "bytes": 3209857
+    },
+    "assets/diaphragm.jpg": {
+      "sha256": "d7f26ad2535b858c20a1555412d32deacf67c54aeb6f50b3b189f94f869f3a84",
+      "bytes": 354979
+    },
+    "assets/README.md": {
+      "sha256": "b9feecfdb081867999d37e65c262d4a69649074d49789a493196f62d3258a544",
+      "bytes": 252
+    },
+    "assets/wu2026-fig2-package-detail.png": {
+      "sha256": "ca3da16ddcc08101d83ac6770e4e1869dab4ca6ad5713d55675801b51872c10b",
+      "bytes": 880882
+    },
+    "assets/soi-mems-process-poster.jpg": {
+      "sha256": "3bf260d3a39f88f1380cd09c904feb49a13bf87d053dbd661cd33d51e44db831",
+      "bytes": 128990
+    },
+    "assets/mems-dynamics.webm": {
+      "sha256": "33a652120432535bb404e6051e7e293d21abf2d3e32ab6e7f5f7a92c8eff2509",
+      "bytes": 2916290
+    },
+    "assets/wu2026-fig2.png": {
+      "sha256": "c2dea604e433c157b414505dc496f3e1ee485b35cf1efa88acc78117e0141004",
+      "bytes": 1859016
+    },
+    "assets/opt2026-fig7-initial-detail.jpg": {
+      "sha256": "ec1e0b8328b43784fe8dbd517cd852f86b1023b33780ae65268311864cfac3cc",
+      "bytes": 373454
+    },
+    "assets/wu2026-fig2-chip-detail.png": {
+      "sha256": "9f8287af5bb094d2dbb9cf83982c364b8217b78e505487b4a706e47f51c436c8",
+      "bytes": 606084
+    },
+    "assets/atlas-bism-ornament.jpg": {
+      "sha256": "d4875a02cdab5113d92d1c9a8fb452f87c37d19c9f8e3cf04d284021c3c1d5e2",
+      "bytes": 345072
+    },
+    "assets/soi-mems-process.webm": {
+      "sha256": "9cc8f53b2424f92a8c64f1d173b1da31922744c442c4777cb41a0b7c8f687ac5",
+      "bytes": 1307294
+    },
+    "assets/opt2026-fig8.jpg": {
+      "sha256": "916c044a4fc52b681808edb812f46aeda354459ed3852035cbf64a72c3cd7f65",
+      "bytes": 720807
+    },
+    "assets/package.jpg": {
+      "sha256": "2df9fc2d4f9e57c7673588127b6a375ccc893f29010d25d631c4babf1ceb0bab",
+      "bytes": 366392
+    },
+    "assets/nist-dicing.jpg": {
+      "sha256": "e639fc88a4b0405e6860b122402003f31fd353495f25fcfc9b09f0bd8a9ed61a",
+      "bytes": 38980
+    },
+    "assets/mems-packaging-poster.jpg": {
+      "sha256": "d3fadd2eb53bd964f9890c33abbc800941b9d29a150952e407c443e71b324ff6",
+      "bytes": 144417
+    },
+    "assets/islx-package.jpg": {
+      "sha256": "b53b4396096dcce807b2ab24483d720e6f1b2e177c2098cef3aa1d58f1b84e63",
+      "bytes": 261829
+    },
+    "assets/soi.jpg": {
+      "sha256": "a81e87e111ca82cfab3b7084082c387f4da37b1d4d9fd5347209a3f5be799e95",
+      "bytes": 375508
+    },
+    "assets/nist-wirebond.jpg": {
+      "sha256": "74e47c6d4cf2c5e973067dcfa278fb8998e7dbf35ef646f2b435911244526439",
+      "bytes": 28772
+    },
+    "assets/nist-bonder.jpg": {
+      "sha256": "7d9d9aa7b29c14cbd60e49e5afb91ee12fc8ff62b847e6547589e30a7ad0b0df",
+      "bytes": 58568
+    },
+    "scripts/verify_release.py": {
+      "sha256": "acac71657d2966149d2c004388ec59a45826d437e680a0aa1784bc66d3588b21",
+      "bytes": 1302
+    },
+    "references/README.md": {
+      "sha256": "754f94e2712f59c8df5e6ed8e09f7065e6f1f0b49315ec0b256fd6206b747a33",
+      "bytes": 285
+    },
+    "docs/media/cover.jpg": {
+      "sha256": "fab82ed53cefbd210b73a2b19288209b44335987c31434a28e5e738c4c818a52",
+      "bytes": 168792
+    },
+    "docs/media/soiflow.jpg": {
+      "sha256": "eb44932040f4a9e1995a222c20dd0283df93fc6a78f8eaedb113c9908a02f9c4",
+      "bytes": 149574
+    },
+    "docs/media/differential.jpg": {
+      "sha256": "b5bfb0305ad1a573c8d9d94d3b4599100cca55010408d81b662d7fcb933a3c9c",
+      "bytes": 128077
+    },
+    "docs/media/pmut2026.jpg": {
+      "sha256": "8f1472e2ef4bbb75beda455882f6233e2a697836b397aff7d4a9cf83b18c84fe",
+      "bytes": 138880
+    },
+    "docs/media/mission.jpg": {
+      "sha256": "7d016ca258dc664f3b573be02bafe2004b13032085d7497daa0fa4d5252ef9ab",
+      "bytes": 135158
+    },
+    "docs/media/oscillator.jpg": {
+      "sha256": "7ac21a530afa05e5fa38bbecb002f811f0f36d9f64ff616aaca5db964873a976",
+      "bytes": 119968
+    },
+    "docs/media/package.jpg": {
+      "sha256": "66a4e16ae511b69e2461d272bf7619e32397934906721092b7640e7ce5033514",
+      "bytes": 137580
+    },
+    ".github/workflows/ci.yml": {
+      "sha256": "ab4c5f9fea59113bd7fca3ee924f95e0084be62bdc52efb7dcb88da3d4044667",
+      "bytes": 561
+    },
+    "python/root-motion/verification.json": {
+      "sha256": "d79b096ab05906329cc9305fd3677516962e793bf6ff4690f82be7d1256377e3",
+      "bytes": 1214
+    },
+    "python/root-motion/render_mems.mjs": {
+      "sha256": "d2fb93beda1895a8e9816f24957888be7394663d63d1a11b1737a8a71d8e3f96",
+      "bytes": 6365
+    },
+    "python/root-motion/verify-motion.py": {
+      "sha256": "3dcd9cad365883042a9ab653c671b1396a3992239edda8e67e5b5d9d5bcc9553",
+      "bytes": 2418
+    },
+    "python/root-motion/mems-motion.js": {
+      "sha256": "a6722a99de57c60012815e9580967aaa2e1b9b36db367383b4ebe751e88db381",
+      "bytes": 20507
+    },
+    "assets/fonts/SansArabic-Regular.ttf": {
+      "sha256": "ff0eab22a00b9988123264192ebfbc48496c77f34a6948da7ed7caecad272a65",
+      "bytes": 244072
+    },
+    "assets/fonts/OFL-Vazirmatn.txt": {
+      "sha256": "17e355067c8284f47743a1ee3b1ef7ff684ff0601eda357f9353b10b3016ab31",
+      "bytes": 4391
+    },
+    "assets/fonts/BarlowCondensed-Bold.ttf": {
+      "sha256": "415b7b23a7f3718e8f4aff253f191f56210ec4f964160a3d0f54834c3ea6912c",
+      "bytes": 104316
+    },
+    "assets/fonts/OFL-BarlowCondensed.txt": {
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "bytes": 4377
+    },
+    "assets/fonts/Vazirmatn.ttf": {
+      "sha256": "696249a2c74b39ffdef55de4df2809c5b639d3ff80d618d8160a095d2fd49dca",
+      "bytes": 241328
+    },
+    "assets/fonts/SansArabic-Bold.ttf": {
+      "sha256": "ac7e7fba02c6c33fd1adfe97222c3fb126c28807de14411c2fcffded4449ccb6",
+      "bytes": 252940
+    },
+    "assets/fonts/NOTICE-Noto.txt": {
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "bytes": 5208
+    },
+    "assets/documentary/manifest.json": {
+      "sha256": "217732fe7c3cc212cea1da8e34e4cadebf5da7ba09312e99389bad6aeeb8cc13",
+      "bytes": 7744
+    }
+  }
+}
